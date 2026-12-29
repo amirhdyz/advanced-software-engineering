@@ -18,11 +18,11 @@ Framework: Flask
 
 
 اجرای پروژه
+
+نصب Framework
+ترمینال VS Code رو باز کن و دستور زیر رو بزن:
+python -m pip install flask
 داخل ترمینال بنویسید:
-cd "C:\Users\amirhdyz\Desktop\Python Projects\project2"
-
-
-بعد:
 python app.py
 
 
